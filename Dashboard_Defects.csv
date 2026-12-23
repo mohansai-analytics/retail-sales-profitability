@@ -1,0 +1,6 @@
+Project,Severity,Issue,Status,Evidence or remaining test
+Retail,Medium,Year comparison missing from management view,FIXED AND VERIFIED,Executive.xlsx and Reconciled.csv
+Retail,Medium,Repeated trend on operating report pages,FIXED BUT NOT INDEPENDENTLY VERIFIED,Gross INR vs Net INR source change
+Retail,Medium,Native Excel and M refresh,BLOCKED BY ENVIRONMENT,Excel desktop required
+Retail,High,DAX and visual interaction checks,BLOCKED BY ENVIRONMENT,Power BI Desktop required
+Retail,High,PBIX and native report screenshots,STILL OPEN,Export only after validation

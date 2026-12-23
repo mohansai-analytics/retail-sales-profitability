@@ -1,5 +1,16 @@
 # Retail contribution
 
+## 2025 operating review
+
+[Interactive Excel dashboard](Executive.xlsx) · [Power BI source and DAX tests](Management_PBIP.zip) · [Validation](Dashboard_QA.md) · [Results](Reconciled.csv) · [Defect register](Dashboard_Defects.csv)
+
+Choose a scope in B2 to compare 2025 with 2024. Breakdown compares all groups. The operating data are synthetic. External US benchmarks appear separately in Review.xlsx and on the benchmark report page.
+
+![Executive workbook rendered with LibreOffice](Executive.png)
+
+The revised Power BI source compares Gross INR vs Net INR by month and shows Profit INR by store. Extract the full archive and open Management/Sales.pbip. The existing PowerBI folder preserves the earlier version. Native desktop testing and PBIX export are pending.
+
+
 In 2026 Q3, net margin reached 5.00%, compared with 4.92% a year earlier. This US benchmark is separate from the synthetic operating case in INR.
 
 ![Excel dashboard](Excel.png)
