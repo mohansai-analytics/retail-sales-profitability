@@ -12,24 +12,20 @@ After-tax income divided by revenue measures corporate net margin. Dollar change
 
 West2 in 2025-10 recorded the lowest store margin (%) at 24.75. Ties show the first occurrence. Each receipt contains one SKU. Same-month returns reverse both discounted sales and original cost. Profit excludes store overhead. Compare stores using the retained-unit margin.
 
+[Operating dashboard](Operations.xlsx) · [Benchmark workbook](Review.xlsx) · [Management report](Management.pdf) · [Operating PDF](Business_Analysis/Operations.pdf)
 
-## Downloads
+![Simulated operating dashboard](Operations.png)
 
-[Project ZIP](Retail_MIS.zip) · [Benchmark workbook](Review.xlsx) · [Management PDF](Management.pdf) · [File list and SHA-256 checksums](SHA256SUMS.txt)
+## Explore the files
 
-Extract the ZIP before opening the files. The file list uses paths inside the archive. It includes the original public extracts, cleaned tables, SQL scripts and exported results. The Synthetic folder holds a separate simulated case. Public and simulated records are never joined.
+| Work area | Direct links |
+|---|---|
+| Public benchmark | [Original data](Raw_Data) · [Cleaned tables](Cleaned_Data) · [Sources and licensing](Documentation/Sources.md) |
+| Simulated operations | [Events](Synthetic/Events.csv) · [Monthly summary](Synthetic/Monthly.csv) · [Power Query](Synthetic/Import.pq) |
+| PostgreSQL | [Schema and imports](Database) · [Analysis and checks](SQL_Queries) · [Executed results](Query_Results) |
+| Evidence | [Quality checks](Data_Quality_Report/Checks.md) · [Management findings](Business_Analysis/Review.md) · [Architecture, KPIs, dictionary and reproduction](Documentation/Guide.md) |
+| Power BI | [Source project](PowerBI) · [Measures](PowerBI/Measures.md) · [Model](PowerBI/Sales.SemanticModel/model.bim) |
 
-[Simulated operations workbook](Operations.xlsx)
+Select the reporting group in B3 and year in D3 of Operations. The US data and simulated Indian operations use separate calculations. The screenshots show Excel. Power BI Desktop testing, DAX execution and PBIX export remain outstanding.
 
-![Simulated operations dashboard](Operations.png)
-
-Power BI sources are provided as PBIP projects inside the ZIP. Power BI Desktop testing and PBIX export remain outstanding. The images above show spreadsheet dashboards.
-
-# Retail corporate profitability
-
-US Census Bureau via FRED, Federal Reserve Bank of St. Louis. Retrieved 23 December 2026. Public domain, citation requested. The CSV files in Raw_Data retain the downloaded bytes. Unadjusted quarterly results for US retail corporations. Data can be revised.
-
-* a = [Revenue](https://fred.stlouisfed.org/series/QFR101RETUSNO), USD million. [CSV](https://fred.stlouisfed.org/graph/fredgraph.csv?id=QFR101RETUSNO)
-* b = [After-tax income](https://fred.stlouisfed.org/series/QFR115RETUSNO), USD million. [CSV](https://fred.stlouisfed.org/graph/fredgraph.csv?id=QFR115RETUSNO)
-
-One observation per period start and series. The series table defines units and labels. The performance table pivots observations by exact period. The indicator is b/a. Raw files are independent of the synthetic operating example.
+Use Code → Download ZIP to obtain the current repository, including the complete PBIP folder. The [original backup](Retail_MIS.zip) and [archive hashes](SHA256SUMS.txt) preserve the previous snapshot. [Current checksums](Current_SHA256.txt) cover the live deliverables excluding the checksum file and publication automation.

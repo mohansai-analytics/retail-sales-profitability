@@ -1,0 +1,178 @@
+{
+  "compatibilityLevel": 1600,
+  "model": {
+    "culture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "sourceQueryCulture": "en-US",
+    "tables": [
+      {
+        "name": "Public",
+        "columns": [
+          {
+            "name": "Period",
+            "dataType": "string",
+            "sourceColumn": "Period",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Year",
+            "dataType": "string",
+            "sourceColumn": "Year",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Quarter",
+            "dataType": "string",
+            "sourceColumn": "Quarter",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Revenue",
+            "dataType": "double",
+            "sourceColumn": "Revenue",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "After-tax income",
+            "dataType": "double",
+            "sourceColumn": "After-tax income",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Public",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Payload = Text.Combine({\"XZhLslwhCEC3ksq4k+Kn4DIyTmX/2wjgj3ZkV+pEz0UEfX///iQA+IXw85O/1vDjj/z8cOvC9Bs+5j9+w79PwvgLcFJ7+PHHfzEaoFOfZvwFywuTw4yDe8AMVmF9YXaYTEbOjK0XeDtfOJy1awOH1UQPTMeZ1jCduQtowP5PFZYXDucGiOE8GluF9YXDWYzQUqNhgbfzhcPZOrbQGMbXmY8zr2E6N9+TmBmRjCstLx3SXdRSuiNVWF84pHWYTBhGgbf0hX0pIQMKGGXAtZZjvXRkWg/p0NJaaFRaXtqtBfwjc25uSpXWl+agh7akEa0XentfOrxb7yPj18e4Ju14tzWkt1CH3HQkLl/Zjvelw1uoxZ64t2mvtL50eIvvCebc9jX39r50eA8VTvprK/vx7muY3t2wx9HF1oZWWl46vK0PnfEe/YvWlw5vP1lrd2Rgobf3pX2xxqhtpLeVQ6bHey2h03vomN7C+kXLS7t3Q9/VqAy+BGGl9aXduwGNrFBI6X/o7X3p8G4wen6l1njb8bY1pHfz3OsyT2WzSstLU8ZkHjQk4VZpfenwRsvy9DHSOvXWvnCGmzEO2OcXg9yPHEd7rGGG27pI0MoDKiwvTGtvZnYjY6X1pXnma9ZWD8ywQm/tS4e2DMuqRgJ3boStvf4Twor2GJJzN4VWaXnpjDZ4BPPEC/RK60tHtKlnT/KvZJVCH+zQ4W0e7QggEcvJEjw9Evcwvb2szfrgKfVFy0uHt8Fgndk9WqX1pcNbPXSQMelmhd7Cl/bFOqq361VNbkxOn0Raw/Q2L9+zmmi3SstLh/dgm/EecKsJnk5ZaM6526w9DW+tx9MqCx3e3hcovtLDfas3nl6JvIb07uCtdcydv70ST68stK/SvcRHrfwQYoNK60tz0NR07o40LfT2vnR4a2saO0+eAzerTrfEJTS7ZScxxdlHiCstLx3erfGcG+TWejzdstDh7eWkZ574Kq3Q2/vS/kvB7xs0432LD55uiW0N09tvjIZ5GvzOVml56fD2BpwnjVCQK60vHd4Kq8sbMxV6e186vH1XKL09B+5enm6JfQ3TuwvNHBxCX7S8dHg71HV+5e1/eLploXnSmhUCMzaH3t6XDu/mpTW8/bahNyanW+JaYnbLPoA1b1VeKqjS8tIUMbGBM7+Fv2h9afdWIsE8Ox54KPT2vnR4W5uNhD0J71eebom2hvRWGpy3Y8+qDpWWlw7v3mdLIyh3AjzdstDh3YE45/b0tkJv70v7YkYN8jT4Vt57KZ52iWMN09tP+swqRbRKy0uHt9mYO+/vp15pfWnOCHKbla1Tpbf3pcO7cc+M9dvVrRB0+iXBGqa3+jVpdu52X0V0+mWh3dtvjpZvBi8+OiqtL+3efpGBrMj+ILBWaISX9sU8AUfe2FzkdhI6/ZL2kN5mChT5LZq5eGl5afcezaF8zfmRp0rrS7v38KdFvirFQ9ILvb0v7Yv5RXPkc8F7yrhXJToNk2gNKT6iq+VxYL1NjU7DLDTF5OjJlzH03fyaXF88zM0vpvM8SNnN0zELnea+iYh5NPk+XOm0TOI1THPxh3luUORKpeWl05yM8kT4f0OsuL44J+4PDc1k6bfF0mmaBU91vxlk3vrT+/5RgU7XpOU0u+ZQgFk7mQUqLS+d6n5hi/Ltk4NYxfXFU91rTw/cTxJVl61+8VD326Plg1fMbxMHP42T2hpS3Wf3zcnA+PRacXnxdB/kXSWzsd8nL53WWfB093skQv65pabj6Z0FT/eOkAXA+/l9mNJpntTXsNwHQszqV4u8JV5cXjzcvX+vSxkyNK68vjwnP6xlEgxJ/N9/\"}),",
+                "    Items = Json.Document(Binary.Decompress(Binary.FromText(Payload,BinaryEncoding.Base64),Compression.Deflate)),",
+                "    Source = Table.FromRows(Items, {\"Period\",\"Year\",\"Quarter\",\"Revenue\",\"After-tax income\"}),",
+                "    Result = Table.TransformColumnTypes(Source, {{\"Period\", type text}, {\"Year\", type text}, {\"Quarter\", type text}, {\"Revenue\", type number}, {\"After-tax income\", type number}}, \"en-US\")",
+                "in Result"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Latest Revenue",
+            "expression": "VAR LastKey = MAX('Public'[Period]) RETURN CALCULATE(MAX('Public'[Revenue]), 'Public'[Period]=LastKey)",
+            "formatString": "#,0.00"
+          },
+          {
+            "name": "Latest After-tax income",
+            "expression": "VAR LastKey = MAX('Public'[Period]) RETURN CALCULATE(MAX('Public'[After-tax income]), 'Public'[Period]=LastKey)",
+            "formatString": "#,0.00"
+          },
+          {
+            "name": "Net margin",
+            "expression": "DIVIDE([Latest After-tax income],[Latest Revenue])",
+            "formatString": "0.00%"
+          },
+          {
+            "name": "Periods",
+            "expression": "DISTINCTCOUNT('Public'[Period])",
+            "formatString": "0"
+          },
+          {
+            "name": "Case Gross INR",
+            "expression": "SUM('Company'[Gross INR])",
+            "formatString": "#,0.00"
+          },
+          {
+            "name": "Case Discount INR",
+            "expression": "SUM('Company'[Discount INR])",
+            "formatString": "#,0.00"
+          },
+          {
+            "name": "Case Returns INR",
+            "expression": "SUM('Company'[Returns INR])",
+            "formatString": "#,0.00"
+          },
+          {
+            "name": "Case Net INR",
+            "expression": "SUM('Company'[Net INR])",
+            "formatString": "#,0.00"
+          },
+          {
+            "name": "Case Profit INR",
+            "expression": "SUM('Company'[Profit INR])",
+            "formatString": "#,0.00"
+          },
+          {
+            "name": "Gross margin",
+            "expression": "DIVIDE([Case Profit INR],[Case Net INR])",
+            "formatString": "0.0%"
+          }
+        ]
+      },
+      {
+        "name": "Company",
+        "columns": [
+          {
+            "name": "Month",
+            "dataType": "string",
+            "sourceColumn": "Month",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Store",
+            "dataType": "string",
+            "sourceColumn": "Store",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Gross INR",
+            "dataType": "double",
+            "sourceColumn": "Gross INR",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Discount INR",
+            "dataType": "double",
+            "sourceColumn": "Discount INR",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Returns INR",
+            "dataType": "double",
+            "sourceColumn": "Returns INR",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Net INR",
+            "dataType": "double",
+            "sourceColumn": "Net INR",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Profit INR",
+            "dataType": "double",
+            "sourceColumn": "Profit INR",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Company",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Payload = Text.Combine({\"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\"}),",
+                "    Items = Json.Document(Binary.Decompress(Binary.FromText(Payload,BinaryEncoding.Base64),Compression.Deflate)),",
+                "    Source = Table.FromRows(Items, {\"Month\",\"Store\",\"Gross INR\",\"Discount INR\",\"Returns INR\",\"Net INR\",\"Profit INR\"}),",
+                "    Result = Table.TransformColumnTypes(Source, {{\"Month\", type text}, {\"Store\", type text}, {\"Gross INR\", type number}, {\"Discount INR\", type number}, {\"Returns INR\", type number}, {\"Net INR\", type number}, {\"Profit INR\", type number}}, \"en-US\")",
+                "in Result"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
